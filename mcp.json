@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "askbuzz": {
+      "url": "https://ask.buzz.ai/mcp",
+      "auth": {
+        "CLIENT_ID": "askbuzz-claude-connector",
+        "scopes": ["askbuzz", "offline_access"]
+      }
+    }
+  }
+}

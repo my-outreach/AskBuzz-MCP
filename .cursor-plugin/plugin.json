@@ -1,0 +1,9 @@
+{
+  "name": "askbuzz",
+  "description": "AskBuzz prospecting, enrichment, and multi-channel outreach over remote MCP.",
+  "version": "1.0.0",
+  "author": { "name": "Buzz", "email": "hello@buzz.ai" },
+  "homepage": "https://www.buzz.ai",
+  "keywords": ["askbuzz", "sales", "prospects", "enrichment", "mcp"],
+  "logo": "assets/logo.svg"
+}
