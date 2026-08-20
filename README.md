@@ -1,16 +1,16 @@
 # AskBuzz MCP plugin
 
-Thin public plugin that connects Cursor, Claude, and other MCP clients to the hosted AskBuzz server. **This folder is what you publish** — not the AskBuzz application repo.
+Thin public plugin that connects Cursor, Claude, and other MCP clients to the hosted AskBuzz server. **This repository is what you publish** — not the AskBuzz application.
 
 - **MCP URL:** `https://ask.buzz.ai/mcp`
 - **Auth:** OAuth 2.1 (Buzz sign-in). Optional advanced: `Authorization: Bearer <Buzz API token>`
 - **Privacy:** https://www.buzz.ai/privacy
-- **Docs:** https://ask.buzz.ai (product) · this README for MCP install
+- **Repo:** https://gitlab.com/build34/askbuzz-mcp
 
 ## Cursor Marketplace
 
-1. Copy this `plugins/askbuzz` directory into its own **public** GitHub repo (open-source listing requirement).
-2. Submit at [cursor.com/marketplace/publish](https://cursor.com/marketplace/publish).
+1. Submit this public GitLab repo at [cursor.com/marketplace/publish](https://cursor.com/marketplace/publish).
+2. Set the plugin logo to an absolute URL if Cursor does not resolve GitLab relative paths (file: `assets/logo.svg`).
 3. Reviewers connect to `https://ask.buzz.ai/mcp` and complete Buzz OAuth.
 
 Until it is listed, users can add a custom MCP in `~/.cursor/mcp.json`:
@@ -33,13 +33,13 @@ Then **Customize → MCPs → askbuzz → Authenticate**.
 
 ### Linux (`cursor://` / xdg-open)
 
-Fedora/AppImage often has no `cursor://` handler. Install the official Cursor RPM, or register `x-scheme-handler/cursor` (see Cursor Linux docs). Completing OAuth in the same browser session still requires the OS to return the callback to Cursor.
+Fedora/AppImage often has no `cursor://` handler. Install the official Cursor RPM, or register `x-scheme-handler/cursor`. Completing OAuth still requires the OS to return the callback to Cursor.
 
 ## Claude Connectors / Claude Code
 
 - Claude.ai: **Customize → Connectors → Add custom connector** → `https://ask.buzz.ai/mcp`
 - If registration fails: OAuth Client ID `askbuzz-claude-connector` (no secret)
-- Claude Code: install this plugin or point `.mcp.json` at the same URL (`oauth: true`)
+- Claude Code: point `.mcp.json` at the same URL (`oauth: true`)
 
 ## What the tools can do
 
