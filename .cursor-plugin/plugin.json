@@ -1,9 +1,10 @@
 {
-  "name": "askbuzz",
-  "description": "AskBuzz prospecting, enrichment, and multi-channel outreach over remote MCP.",
-  "version": "1.0.0",
+  "name": "buzz-mcp",
+  "displayName": "Buzz MCP",
+  "description": "Buzz MCP — prospecting, enrichment, and multi-channel outreach over remote MCP.",
+  "version": "1.0.1",
   "author": { "name": "Buzz", "email": "hello@buzz.ai" },
   "homepage": "https://www.buzz.ai",
-  "keywords": ["askbuzz", "sales", "prospects", "enrichment", "mcp"],
-  "logo": "assets/logo.svg"
+  "keywords": ["buzz", "buzz-mcp", "sales", "prospects", "enrichment", "mcp"],
+  "logo": "https://gitlab.com/build34/askbuzz-mcp/-/raw/main/assets/logo.svg"
 }

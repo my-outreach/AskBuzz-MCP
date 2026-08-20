@@ -1,6 +1,6 @@
-# AskBuzz MCP plugin
+# Buzz MCP plugin
 
-Thin public plugin that connects Cursor, Claude, and other MCP clients to the hosted AskBuzz server. **This repository is what you publish** — not the AskBuzz application.
+Thin public plugin that connects Cursor, Claude, and other MCP clients to the hosted Buzz MCP server. **This repository is what you publish** — not the AskBuzz application.
 
 - **MCP URL:** `https://ask.buzz.ai/mcp`
 - **Auth:** OAuth 2.1 (Buzz sign-in). Optional advanced: `Authorization: Bearer <Buzz API token>`
@@ -10,7 +10,7 @@ Thin public plugin that connects Cursor, Claude, and other MCP clients to the ho
 ## Cursor Marketplace
 
 1. Submit this public GitLab repo at [cursor.com/marketplace/publish](https://cursor.com/marketplace/publish).
-2. Set the plugin logo to an absolute URL if Cursor does not resolve GitLab relative paths (file: `assets/logo.svg`).
+2. Logo is the Buzz wordmark (`assets/logo.svg`), also at an absolute GitLab raw URL in `plugin.json`.
 3. Reviewers connect to `https://ask.buzz.ai/mcp` and complete Buzz OAuth.
 
 Until it is listed, users can add a custom MCP in `~/.cursor/mcp.json`:
@@ -18,7 +18,7 @@ Until it is listed, users can add a custom MCP in `~/.cursor/mcp.json`:
 ```json
 {
   "mcpServers": {
-    "askbuzz": {
+    "buzz-mcp": {
       "url": "https://ask.buzz.ai/mcp",
       "auth": {
         "CLIENT_ID": "askbuzz-claude-connector",
@@ -29,7 +29,7 @@ Until it is listed, users can add a custom MCP in `~/.cursor/mcp.json`:
 }
 ```
 
-Then **Customize → MCPs → askbuzz → Authenticate**.
+Then **Customize → MCPs → buzz-mcp → Authenticate**.
 
 ### Linux (`cursor://` / xdg-open)
 

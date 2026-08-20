@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "askbuzz": {
+    "buzz-mcp": {
       "url": "https://ask.buzz.ai/mcp",
       "auth": {
         "CLIENT_ID": "askbuzz-claude-connector",
