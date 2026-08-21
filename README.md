@@ -5,7 +5,7 @@ Thin public plugin that connects Cursor, Claude, and other MCP clients to the ho
 - **MCP URL:** `https://ask.buzz.ai/mcp`
 - **Auth:** OAuth 2.1 (Buzz sign-in). Optional advanced: `Authorization: Bearer <Buzz API token>`
 - **Privacy:** https://www.buzz.ai/privacy
-- **Repo:** https://gitlab.com/build34/askbuzz-mcp
+- **Repo:** https://gitlab.com/BuzzAi/askbuzz-mcp
 
 ## Cursor Marketplace
 
