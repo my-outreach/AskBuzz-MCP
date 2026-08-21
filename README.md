@@ -3,7 +3,7 @@
 Thin public plugin that connects Cursor, Claude, and other MCP clients to the hosted Buzz MCP server. **This repository is what you publish** — not the AskBuzz application.
 
 - **MCP URL:** `https://ask.buzz.ai/mcp`
-- **Auth:** OAuth 2.1 (Buzz sign-in). Optional advanced: `Authorization: Bearer <Buzz API token>`
+- **Auth:** OAuth 2.1 (Buzz sign-in; clients send the OAuth access token as Bearer)
 - **Privacy:** https://www.buzz.ai/privacy
 - **Repo:** https://gitlab.com/BuzzAi/askbuzz-mcp
 
