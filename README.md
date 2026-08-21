@@ -21,7 +21,7 @@ Until it is listed, users can add a custom MCP in `~/.cursor/mcp.json`:
     "buzz-mcp": {
       "url": "https://ask.buzz.ai/mcp",
       "auth": {
-        "CLIENT_ID": "askbuzz-claude-connector",
+        "CLIENT_ID": "buzz-mcp",
         "scopes": ["askbuzz", "offline_access"]
       }
     }
@@ -38,7 +38,7 @@ Fedora/AppImage often has no `cursor://` handler. Install the official Cursor RP
 ## Claude Connectors / Claude Code
 
 - Claude.ai: **Customize → Connectors → Add custom connector** → `https://ask.buzz.ai/mcp`
-- If registration fails: OAuth Client ID `askbuzz-claude-connector` (no secret)
+- If registration fails: OAuth Client ID `buzz-mcp` (no secret)
 - Claude Code: point `.mcp.json` at the same URL (`oauth: true`)
 
 ## What the tools can do

@@ -3,7 +3,7 @@
     "buzz-mcp": {
       "url": "https://ask.buzz.ai/mcp",
       "auth": {
-        "CLIENT_ID": "askbuzz-claude-connector",
+        "CLIENT_ID": "buzz-mcp",
         "scopes": ["askbuzz", "offline_access"]
       }
     }
