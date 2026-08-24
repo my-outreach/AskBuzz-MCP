@@ -4,9 +4,22 @@
   "displayName": "Buzz MCP",
   "description": "Buzz MCP — prospecting, enrichment, and multi-channel outreach over remote MCP.",
   "version": "1.0.1",
-  "author": { "name": "Buzz", "email": "hello@buzz.ai" },
+  "author": {
+    "name": "Buzz",
+    "email": "hello@buzz.ai",
+    "url": "https://www.buzz.ai"
+  },
   "homepage": "https://www.buzz.ai",
-  "keywords": ["buzz", "buzz-mcp", "sales", "prospects", "enrichment", "mcp", "outreach"],
-  "logo": "https://gitlab.com/BuzzAi/askbuzz-mcp/-/raw/main/assets/logo.svg",
-  "license": "MIT"
+  "repository": "https://github.com/my-outreach/AskBuzz-MCP",
+  "license": "MIT",
+  "keywords": [
+    "buzz",
+    "buzz-mcp",
+    "sales",
+    "prospects",
+    "enrichment",
+    "mcp",
+    "outreach"
+  ],
+  "logo": "https://github.com/my-outreach/AskBuzz-MCP/raw/main/assets/logo.svg"
 }

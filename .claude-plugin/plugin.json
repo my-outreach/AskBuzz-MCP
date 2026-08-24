@@ -1,0 +1,22 @@
+{
+  "name": "buzz-mcp",
+  "version": "1.0.1",
+  "description": "Buzz MCP — prospecting, enrichment, and multi-channel outreach over remote MCP.",
+  "author": {
+    "name": "Buzz",
+    "email": "hello@buzz.ai",
+    "url": "https://www.buzz.ai"
+  },
+  "homepage": "https://www.buzz.ai",
+  "repository": "https://github.com/my-outreach/AskBuzz-MCP",
+  "license": "MIT",
+  "keywords": [
+    "buzz",
+    "buzz-mcp",
+    "sales",
+    "prospects",
+    "enrichment",
+    "mcp",
+    "outreach"
+  ]
+}
