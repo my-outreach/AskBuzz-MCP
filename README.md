@@ -19,7 +19,7 @@ buzz-mcp/
 ├── CHANGELOG.md
 ├── README.md
 ├── SETUP.md
-└── assets/logo.svg
+└── assets/icon.png
 ```
 
 Validate before submitting:
@@ -31,7 +31,7 @@ claude plugin validate .
 ## Cursor Marketplace
 
 1. Submit this public repo at [cursor.com/marketplace/publish](https://cursor.com/marketplace/publish).
-2. Logo is the Buzz wordmark (`assets/logo.svg`), also at an absolute GitHub raw URL in `plugin.json`.
+2. Logo is the Buzz icon (`assets/icon.png`), also at an absolute GitHub raw URL in `plugin.json`.
 3. Reviewers connect to `https://ask.buzz.ai/mcp` and complete Buzz OAuth.
 
 Until it is listed, users can add a custom MCP in `~/.cursor/mcp.json`:
